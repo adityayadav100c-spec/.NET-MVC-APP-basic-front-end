@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BlazorApp/BlazorApp.csproj" />
+  <Project Path="GrpcClient/GrpcClient.csproj" />
+  <Project Path="GrpcServer/GrpcServer.csproj" />
+  <Project Path="MvcApp/MvcApp.csproj" />
+</Solution>
